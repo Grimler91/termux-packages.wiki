@@ -408,7 +408,7 @@ Hosted in Warsaw, Poland. Updated every 6 hours. 20Gbp/s and is IPV4/IPV6/RSYNC/
 
 ##### Mirror by [grimler](https://github.com/grimler91)
 
-Hosted in Helsinki, Finland. Mirrored from the main node, updated hourly.
+Hosted in Helsinki, Finland. Mirrored from the main node and updated hourly.
 
 | Repository                                             | sources.list entry                                      |
 |:-------------------------------------------------------|:--------------------------------------------------------|
